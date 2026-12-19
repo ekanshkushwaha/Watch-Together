@@ -4,7 +4,7 @@
 
 ### 🔗 Live app: **[watchtogether-ej.onslate.in](https://watchtogether-ej.onslate.in)**
 
-![A room: a shared screen, live cameras and chat](screenshots/02-room.png)
+![A room: a shared screen, live cameras and chat](02-room.png)
 
 ---
 
