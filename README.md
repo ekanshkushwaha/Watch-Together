@@ -62,7 +62,7 @@
 |---|---|
 | ![Sign-in page](07-signin.png) | ![Sign-up page with the password checklist](08-signup.png) |
 
-<p align="center"><img src="screenshots/06-phone.png" alt="Watching on a phone" width="320" /></p>
+<p align="center"><img src="06-phone.png" alt="Watching on a phone" width="320" /></p>
 <p align="center"><em>Watching on a phone: shared screen, cameras and the room controls.</em></p>
 
 *Screenshots use made-up people and a demo page made for this showcase.*
