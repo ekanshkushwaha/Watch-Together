@@ -1,4 +1,4 @@
-# Watch together
+# Watch Together
 
 **Share screens, together.** Create a room, send the code, and watch each other's screens live while you chat, with cameras, stickers and GIFs, from any device.
 
