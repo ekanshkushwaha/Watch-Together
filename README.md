@@ -50,21 +50,6 @@
 
 ## Screenshots
 
-| Home | Dark theme |
-|---|---|
-| ![Home page with the saved room](screenshots/01-home.png) | ![The room in dark theme](screenshots/03-dark.png) |
-
-| Stickers | People |
-|---|---|
-| ![Sticker picker in the chat](screenshots/04-stickers.png) | ![People list: who is sharing and watching](screenshots/05-people.png) |
-
-| Sign in | Sign up with a strong password |
-|---|---|
-| ![Sign-in page](screenshots/07-signin.png) | ![Sign-up page with the password checklist](screenshots/08-signup.png) |
-
-<p align="center"><img src="screenshots/06-phone.png" alt="Watching on a phone" width="320" /></p>
-<p align="center"><em>Watching on a phone: shared screen, cameras and the room controls.</em></p>
-
 *Screenshots use made-up people and a demo page made for this showcase.*
 
 ---
